@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/banner.png" width="100%" alt="Bannière Imane Ait Moussa">
+</p>
+
 # 👋 Bonjour, moi c'est Imane !
 
 ### 🎓 Étudiante en Bachelor | Réseaux, Cybersécurité & Cloud Computing
